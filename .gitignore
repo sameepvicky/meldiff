@@ -1,0 +1,7 @@
+# Byte-compiled output
+*.elc
+
+# Emacs backup / autosave files
+*~
+\#*\#
+.\#*
